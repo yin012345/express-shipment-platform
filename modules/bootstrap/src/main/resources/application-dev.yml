@@ -1,0 +1,17 @@
+# Framework-only placeholder. No credentials here; inject via environment or key management system.
+spring:
+  datasource:
+    url: ${EXPRESS_DB_URL:jdbc:mysql://localhost:3306/express_shipment?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai}
+    username: ${EXPRESS_DB_USER:express}
+    password: ${EXPRESS_DB_PASSWORD:}
+  data:
+    redis:
+      host: ${EXPRESS_REDIS_HOST:localhost}
+      port: ${EXPRESS_REDIS_PORT:6379}
+
+express:
+  mq:
+    topic: EXPRESS_PAYMENT_EVENT
+    tag: PAYMENT_SUCCEEDED
+  wechat-pay:
+    notify-url: ${EXPRESS_WECHAT_NOTIFY_URL:}

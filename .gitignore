@@ -1,0 +1,29 @@
+target/
+!.gitkeep
+*.class
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets: never commit
+.env
+.env.*
+application-local.yml
+application-prod.yml
+**/application-*.yml
+!**/application.yml
+!**/application-dev.yml
+*.pem
+*.p12
+*.jks
+
+# Build / tooling
+.mvn/timing.properties
+.flattened-pom.xml
